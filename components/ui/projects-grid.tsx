@@ -2,7 +2,8 @@
 
 import React, { Suspense } from "react";
 import { useSearchParams } from "next/navigation";
-import { ArrowUpRight, Cpu, Layers, CheckCircle2 } from "lucide-react";
+import Link from "next/link";
+import { ArrowUpRight, Cpu, Layers, CheckCircle2, Lock } from "lucide-react";
 import { projectsData } from "@/data/projects";
 
 function ProjectsGridContent() {
@@ -35,11 +36,13 @@ function ProjectsGridContent() {
             <div>
               <div className="flex justify-between items-start mb-4">
                 <h3 className="text-2xl font-bold tracking-tight text-white group-hover:text-transparent group-hover:bg-clip-text group-hover:bg-gradient-to-r group-hover:from-primary group-hover:to-accent transition-colors duration-300">
-                  {project.title}
+                  <Link href={`/projects/${project.id}`}>
+                    {project.title}
+                  </Link>
                 </h3>
-                <a 
-                  href={project.url} 
-                  target="_blank" 
+                <a
+                  href={project.url}
+                  target="_blank"
                   rel="noopener noreferrer"
                   className="p-2 rounded-full bg-white/5 text-foreground hover:bg-white/10 hover:text-white transition-colors"
                   aria-label={`View ${project.title} on GitHub`}
@@ -47,6 +50,13 @@ function ProjectsGridContent() {
                   <ArrowUpRight className="w-5 h-5 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
                 </a>
               </div>
+
+              {project.isPrivate && (
+                <p className="inline-flex items-center gap-1.5 text-xs font-medium text-foreground/60 bg-white/5 border border-white/10 rounded-full px-2.5 py-1 mb-4">
+                  <Lock className="w-3 h-3" />
+                  Private repo — showcased as a case study
+                </p>
+              )}
               
               <p className="text-foreground/70 text-sm leading-relaxed mb-6">
                 {project.description}
@@ -78,6 +88,16 @@ function ProjectsGridContent() {
                   ))}
                 </ul>
               </div>
+            </div>
+
+            {/* Case Study Link */}
+            <div className="mt-2 mb-6">
+              <Link
+                href={`/projects/${project.id}`}
+                className="text-sm font-medium text-primary hover:text-accent transition-colors"
+              >
+                Read the case study →
+              </Link>
             </div>
 
             {/* Tech Tags */}

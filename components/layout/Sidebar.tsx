@@ -2,13 +2,13 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Home, Grid, Cpu, ChartBar, Mail, Atom } from "lucide-react";
+import { Home, Grid, ShieldCheck, Wallet, Mail, Atom } from "lucide-react";
 
 export const navItems = [
   { name: "Home", href: "/", icon: Home },
   { name: "Projects", href: "/#projects", icon: Grid },
-  { name: "AI Agents", href: "/?category=ai-agents#projects", icon: Cpu },
-  { name: "Data Science", href: "/?category=data-science#projects", icon: ChartBar },
+  { name: "Fintech", href: "/?category=fintech#projects", icon: Wallet },
+  { name: "AI Safety", href: "/?category=ai-safety#projects", icon: ShieldCheck },
   { name: "Contact", href: "/#contact", icon: Mail },
 ];
 
@@ -62,7 +62,7 @@ export function Sidebar() {
         <div className="p-4 rounded-xl bg-gradient-to-br from-primary/10 to-accent/10 border border-primary/20 backdrop-blur-md relative overflow-hidden group">
           <div className="absolute inset-0 bg-primary/5 opacity-0 group-hover:opacity-100 transition-opacity" />
           <h4 className="text-sm font-semibold text-white mb-1">Available for work</h4>
-          <p className="text-xs text-foreground/60 mb-3">Let's build something amazing together.</p>
+          <p className="text-xs text-foreground/60 mb-3">Let&apos;s build something amazing together.</p>
           <Link
             href="/#contact"
             className="block text-center text-xs font-medium bg-primary/20 hover:bg-primary/40 text-white py-2 rounded-lg transition-colors border border-primary/30"

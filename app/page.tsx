@@ -2,7 +2,7 @@
 
 import { useEffect, useRef } from "react";
 import { ArrowRight, Sparkles, Terminal, Mail } from "lucide-react";
-import { FaWhatsapp, FaInstagram, FaXTwitter, FaDiscord } from "react-icons/fa6";
+import { FaWhatsapp, FaInstagram, FaXTwitter } from "react-icons/fa6";
 import Link from "next/link";
 import { ProfileCard } from "@/components/ui/profile-card";
 import { ProjectsGrid } from "@/components/ui/projects-grid";
@@ -81,7 +81,7 @@ export default function Home() {
         <div className="space-y-6">
           <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-primary/10 border border-primary/20 text-primary text-sm font-medium animate-in fade-in slide-in-from-bottom-4 duration-700">
             <Sparkles className="w-4 h-4" />
-            <span>AI Agent Builder & Vibe Coder</span>
+            <span>AI Engineer & Full-Stack Developer</span>
           </div>
 
           <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold tracking-tight text-white animate-in fade-in slide-in-from-bottom-8 duration-700 delay-150 max-w-4xl leading-tight">
@@ -89,7 +89,7 @@ export default function Home() {
           </h1>
 
           <p className="text-lg md:text-xl text-foreground/70 max-w-2xl leading-relaxed animate-in fade-in slide-in-from-bottom-8 duration-700 delay-300">
-            Developer and Statistical Data Science Student crafting fast, premium web applications with an emphasis on AI-driven workflows and problem Solving.
+            Developer and Data Science student in Ghana, shipping live products — CampusStay for students, Amount for money transfers, and CA for offline e-receipts — with an emphasis on AI-driven workflows and software that solves real problems.
           </p>
         </div>
 
@@ -108,10 +108,10 @@ export default function Home() {
         {/* Stats / Metric Cards */}
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mt-16 animate-in fade-in slide-in-from-bottom-8 duration-700 delay-700 pointer-events-auto">
           {[
-            { label: "AI Agents Built", value: "3" },
-            { label: "Years Vibe Coding", value: "2" },
-            { label: "Currently Building", value: "webapp" },
-            { label: "Data Science Projects", value: "2" }
+            { label: "Featured Projects", value: "6" },
+            { label: "Live in Production", value: "2" },
+            { label: "Platforms", value: "Web · Mobile · API" },
+            { label: "Based in", value: "Ghana" }
           ].map((stat, i) => (
             <div key={i} className="p-6 rounded-2xl glass-panel group hover:bg-white/5 transition-colors border-t border-l border-white/10">
               <p className="text-3xl font-bold text-white mb-1 group-hover:scale-105 transition-transform origin-left">{stat.value}</p>
@@ -144,7 +144,7 @@ export default function Home() {
             <div className="absolute top-0 right-0 w-64 h-64 bg-primary/5 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2 group-hover:bg-primary/10 transition-colors duration-1000"></div>
 
             <p className="text-lg md:text-xl text-foreground/80 leading-relaxed font-light">
-              I am a Full-Stack Developer, AI Automation Engineer, and Data Science Student with a deep fascination for AI Agents and Large Language Models (LLMs). My academic focus anchors my work in statistical integrity, while my engineering toolkit allows me to bring those concepts to life in production.
+              I am a Full-Stack Developer, AI Engineer, and Data Science Student in Ghana. My current work is CampusStay, a live student platform; Amount, a money-transfer app with its own double-entry ledger; and CA, an offline e-receipt app — alongside VocalBridge, on-device speech recognition for atypical speech, and Agent-guard, a safety layer for AI agents.
             </p>
 
             <div className="space-y-6 mt-8">
@@ -160,7 +160,13 @@ export default function Home() {
                 <div className="flex gap-4 items-start">
                   <div className="w-2 h-2 mt-2.5 rounded-full bg-accent flex-shrink-0 shadow-[0_0_10px_rgba(236,72,153,0.5)]"></div>
                   <p className="text-foreground/70 leading-relaxed">
-                    <strong className="text-white font-medium">Data Infrastructure:</strong> Architecting federated query engines, secure databases, and complex data pipelines.
+                    <strong className="text-white font-medium">Fintech & Platforms:</strong> Building Amount&apos;s double-entry ledger and CampusStay&apos;s live student platform — real products, shipped and running, not demos.
+                  </p>
+                </div>
+                <div className="flex gap-4 items-start">
+                  <div className="w-2 h-2 mt-2.5 rounded-full bg-primary flex-shrink-0 shadow-[0_0_10px_rgba(124,58,237,0.5)]"></div>
+                  <p className="text-foreground/70 leading-relaxed">
+                    <strong className="text-white font-medium">Offline-First & Accessible:</strong> CA verifies receipts with no connection at all, and VocalBridge keeps speech recognition on-device — built for low-bandwidth, real-world Ghana.
                   </p>
                 </div>
                 <div className="flex gap-4 items-start">
@@ -176,13 +182,13 @@ export default function Home() {
               <div className="space-y-3 p-6 rounded-2xl bg-white/5 border border-white/5 hover:border-primary/20 transition-colors">
                 <h4 className="text-primary font-semibold tracking-wide uppercase text-sm">How I Build</h4>
                 <p className="text-foreground/70 text-sm leading-relaxed">
-                  Deep technical understanding paired with rapid AI-assisted orchestration ("vibe coding") to ship robust products fast.
+                  Deep technical understanding paired with rapid AI-assisted orchestration (&ldquo;vibe coding&rdquo;) to ship robust products fast.
                 </p>
               </div>
               <div className="space-y-3 p-6 rounded-2xl bg-white/5 border border-white/5 hover:border-accent/20 transition-colors">
                 <h4 className="text-accent font-semibold tracking-wide uppercase text-sm">Current Focus</h4>
                 <p className="text-foreground/70 text-sm leading-relaxed">
-                  Completing my B.Sc. in Data Science while building multi-lingual safety frameworks and agentic workflows.
+                  Shipping CampusStay and Amount in Ghana, while building multi-lingual speech (VocalBridge) and agent safety (Agent-guard) — and contributing to open source along the way.
                 </p>
               </div>
             </div>
@@ -204,7 +210,7 @@ export default function Home() {
           </h2>
           <div className="w-24 h-1 rounded-full bg-gradient-to-r from-primary to-accent mx-auto"></div>
           <p className="text-foreground/60 max-w-2xl mx-auto mt-4">
-            A selection of my recent work in multi-agent systems, statistical AI, and scalable infrastructure.
+            A selection of my recent work — a live student platform, a fintech app, offline-first mobile apps, accessible speech, and AI safety.
           </p>
         </div>
 
@@ -228,8 +234,7 @@ export default function Home() {
             { name: "WhatsApp", icon: FaWhatsapp, href: "https://wa.me/+233594948955", color: "hover:text-[#25D366] hover:border-[#25D366]/50 hover:bg-[#25D366]/10" },
             { name: "Instagram", icon: FaInstagram, href: "https://www.instagram.com/dennistjay/", color: "hover:text-[#E1306C] hover:border-[#E1306C]/50 hover:bg-[#E1306C]/10" },
             { name: "Gmail", icon: Mail, href: "mailto:dennyaaba@gmail.com", color: "hover:text-[#EA4335] hover:border-[#EA4335]/50 hover:bg-[#EA4335]/10" },
-            { name: "X (Twitter)", icon: FaXTwitter, href: "https://x.com/_Dennyspark", color: "hover:text-white hover:border-white/50 hover:bg-white/10" },
-            { name: "Discord", icon: FaDiscord, href: "#", color: "hover:text-[#5865F2] hover:border-[#5865F2]/50 hover:bg-[#5865F2]/10" }
+            { name: "X (Twitter)", icon: FaXTwitter, href: "https://x.com/_Dennyspark", color: "hover:text-white hover:border-white/50 hover:bg-white/10" }
           ].map((social, i) => (
             <a
               key={i}
