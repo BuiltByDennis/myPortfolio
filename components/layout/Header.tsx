@@ -43,10 +43,12 @@ export function Header({ onMenuClick }: HeaderProps) {
       </div>
 
       <div className="flex items-center gap-3 md:gap-5">
-        <button className="p-2 rounded-full text-foreground/60 hover:text-white hover:bg-white/10 transition-colors relative">
+        {/* Bell stays desktop-only; the mobile header shows audio, search, avatar */}
+        <button className="hidden md:flex p-2 rounded-full text-foreground/60 hover:text-white hover:bg-white/10 transition-colors relative">
           <Bell className="w-5 h-5" />
           <span className="absolute top-1.5 right-1.5 w-2 h-2 bg-accent rounded-full border border-background"></span>
         </button>
+
 
         <button
           type="button"
@@ -58,7 +60,16 @@ export function Header({ onMenuClick }: HeaderProps) {
           <span className="hidden sm:inline">{isMuted ? "Enable audio" : "Mute audio"}</span>
         </button>
 
-        <div className="h-8 w-[1px] bg-glass-border mx-1"></div>
+        {/* Mobile search icon (desktop keeps the search input on the left) */}
+        <button
+          type="button"
+          aria-label="Search"
+          className="md:hidden p-2 rounded-xl border border-white/10 bg-white/5 text-foreground/70 hover:text-white hover:bg-white/10 transition-colors"
+        >
+          <Search className="w-5 h-5" />
+        </button>
+
+        <div className="hidden md:block h-8 w-[1px] bg-glass-border mx-1"></div>
 
         <div className="flex items-center gap-3">
           <div className="hidden md:block text-right">
